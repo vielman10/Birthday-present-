@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choose Your Gift 🎁</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    text-align:center;
+    padding:40px;
+}
+
+h1{
+    color:#333;
+}
+
+.gift{
+    display:inline-block;
+    width:150px;
+    height:150px;
+    margin:15px;
+    background:#e53935;
+    color:white;
+    font-size:60px;
+    line-height:150px;
+    border-radius:15px;
+    cursor:pointer;
+    transition:.3s;
+    user-select:none;
+}
+
+.gift:hover{
+    transform:scale(1.08);
+}
+
+.result{
+    margin-top:15px;
+    font-size:22px;
+    font-weight:bold;
+    color:#222;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Pick a Present! 🎉</h1>
+<p>Tap a gift to open it.</p>
+
+<div class="gift" onclick="openGift(this,'⌚ Apple Watch')">🎁</div>
+<div class="gift" onclick="openGift(this,'👟 Shoes')">🎁</div>
+<div class="gift" onclick="openGift(this,'👕 Clothes')">🎁</div>
+<div class="gift" onclick="openGift(this,'🎧 AirPods')">🎁</div>
+
+<div class="result" id="result"></div>
+
+<script>
+function openGift(box, prize){
+    box.innerHTML="✅";
+    box.style.background="#43a047";
+    document.getElementById("result").innerHTML =
+        "Congratulations! You opened: <br><br>" + prize + " 🎉";
+}
+</script>
+
+</body>
+</html>
